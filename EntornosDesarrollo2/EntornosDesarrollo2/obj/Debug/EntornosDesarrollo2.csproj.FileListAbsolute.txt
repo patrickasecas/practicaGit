@@ -1,0 +1,10 @@
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.csproj.AssemblyReference.cache
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.Form1.resources
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.Properties.Resources.resources
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.csproj.GenerateResource.cache
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.csproj.CoreCompileInputs.cache
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\bin\Debug\EntornosDesarrollo2.exe.config
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\bin\Debug\EntornosDesarrollo2.exe
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\bin\Debug\EntornosDesarrollo2.pdb
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.exe
+C:\Users\Alguien\source\repos\EntornosDesarrollo2\EntornosDesarrollo2\obj\Debug\EntornosDesarrollo2.pdb
