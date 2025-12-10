@@ -20,19 +20,30 @@ namespace EntornosDesarrollo2
         private void btnCalcular_Click(object sender, EventArgs e)
         {
             string textoTelegrama;
-            char tipoTelegrama = ' ';
+            char tipoTelegrama = 'o';   // Por defecto, ordinario
             int numPalabras = 0;
-            double coste;
-            //Leo el telegrama
+            double coste = 0;
+
+            // Leo el telegrama
             textoTelegrama = txtTelegrama.Text;
+
             // telegrama urgente?
             if (chkUrgente.Checked)
             {
                 tipoTelegrama = 'u';
             }
-            //Obtengo el número de palabras que forma el telegrama
-            numPalabras = textoTelegrama.Length;
-            //Si el telegrama es ordinario
+
+            // Obtengo el número de palabras que forma el telegrama
+            if (!string.IsNullOrWhiteSpace(textoTelegrama))
+            {
+                // Cuenta palabras separadas por espacios / saltos de línea
+                numPalabras = textoTelegrama
+                    .Split(new char[] { ' ', '\t', '\n', '\r' },
+                           StringSplitOptions.RemoveEmptyEntries)
+                    .Length;
+            }
+
+            // Si el telegrama es ordinario
             if (tipoTelegrama == 'o')
             {
                 if (numPalabras <= 10)
@@ -41,28 +52,23 @@ namespace EntornosDesarrollo2
                 }
                 else
                 {
+                    // Mantengo tu fórmula original
                     coste = 0.5 * numPalabras;
                 }
             }
-            else
-            //Si el telegrama es urgente
+            // Si el telegrama es urgente
+            else if (tipoTelegrama == 'u')
             {
-                if (tipoTelegrama == 'u')
+                if (numPalabras <= 10)
                 {
-                    if (numPalabras <= 10)
-                    {
-                        coste = 5;
-                    }
-                    else
-                    {
-                    }
-                    coste = 5 + 0.75 * (numPalabras - 10);
+                    coste = 5;
                 }
                 else
                 {
+                    coste = 5 + 0.75 * (numPalabras - 10);
                 }
-                coste = 0;
             }
+
             txtPrecio.Text = coste.ToString() + " euros";
         }
     }
